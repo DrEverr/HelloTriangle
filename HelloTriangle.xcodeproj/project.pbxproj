@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		798E5EA82FB63E800025DF10 /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 798E5EA72FB63E800025DF10 /* MetalKit.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		798E5E982FB63E720025DF10 /* HelloTriangle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloTriangle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		798E5EA72FB63E800025DF10 /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +28,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				798E5EA82FB63E800025DF10 /* MetalKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +39,7 @@
 			isa = PBXGroup;
 			children = (
 				798E5E9A2FB63E720025DF10 /* HelloTriangle */,
+				798E5EA62FB63E800025DF10 /* Frameworks */,
 				798E5E992FB63E720025DF10 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +50,14 @@
 				798E5E982FB63E720025DF10 /* HelloTriangle.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		798E5EA62FB63E800025DF10 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				798E5EA72FB63E800025DF10 /* MetalKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
